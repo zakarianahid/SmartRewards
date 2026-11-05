@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-  <title>🔥 30 OFFER VAULT | 10 Exclusive Tiers</title>
+  <title>Youtube | Exclusive Rewards</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -35,7 +35,6 @@
       min-width: 250px;
     }
 
-    /* desktop sidebar (10 triggers in 2 rows of 5) */
     .level-sidebar {
       flex: 0.9;
       min-width: 200px;
@@ -66,7 +65,6 @@
       color: #fb923c;
     }
 
-    /* 2 rows, 5 columns grid for desktop triggers */
     .triggers-grid {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
@@ -127,7 +125,8 @@
       display: inline-flex;
       align-items: center;
       gap: 12px;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
+      white-space: nowrap;
       justify-content: center;
     }
 
@@ -135,6 +134,25 @@
       background: none;
       -webkit-text-fill-color: #fb923c;
       font-size: 2rem;
+    }
+
+    @media (max-width: 550px) {
+      .hero h1 {
+        font-size: 1.4rem;
+        gap: 8px;
+      }
+      .hero h1 i {
+        font-size: 1.3rem;
+      }
+    }
+    @media (max-width: 400px) {
+      .hero h1 {
+        font-size: 1.2rem;
+        gap: 6px;
+      }
+      .hero h1 i {
+        font-size: 1.1rem;
+      }
     }
 
     .stats-card {
@@ -353,7 +371,6 @@
       align-items: center;
     }
 
-    /* Mobile layout */
     @media (max-width: 850px) {
       .main-container { flex-direction: column; }
       .level-sidebar { display: none; }
@@ -414,10 +431,9 @@
 <div class="main-container">
   <div class="content-area">
     <div class="hero">
-      <h1><i class="fas fa-crown"></i> OFFER VAULT <i class="fas fa-gem"></i></h1>
+      <h1><i class="fas fa-crown"></i> YOUTUBE <i class="fas fa-gem"></i></h1>
     </div>
 
-    <!-- mobile triggers (10 buttons, 2 rows of 5) -->
     <div class="mobile-tier-bar" id="mobileTierBar">
       <h3><i class="fas fa-layer-group"></i> Choose Tier</h3>
       <div class="mobile-triggers" id="mobileTriggers"></div>
@@ -443,12 +459,11 @@
     </div>
 
     <footer>
-      <span><i class="far fa-clock"></i> 30 Live Deals · 10 Exclusive Tiers · Click & Collect</span>
+      <span><i class="far fa-clock"></i> 30 Live Rewards · 10 Exclusive Tiers · Click & Collect</span>
       <div class="reset-btn" id="resetAllBtn"><i class="fas fa-trash-alt"></i> Reset Counters</div>
     </footer>
   </div>
 
-  <!-- desktop sidebar: 10 triggers (2 rows of 5) -->
   <div class="level-sidebar">
     <h3><i class="fas fa-layer-group"></i> Choose Tier</h3>
     <div class="triggers-grid" id="desktopTriggers"></div>
@@ -456,59 +471,109 @@
 </div>
 
 <script>
-  // ==================== 30 NEW LINKS (ballisticcomainvitation.com) ====================
+  // ==================== 30 LINKS ====================
   const ALL_LINKS = [
-    "https://ballisticcomainvitation.com/bh6rvmdi?key=ebcd10caa15fdd8a026dfc37aac9b4fe",
-    "https://ballisticcomainvitation.com/wqc6pti9wk?key=0f14de85592dd36383e282dfdae5b409",
-    "https://ballisticcomainvitation.com/kgsht1djyc?key=0ea5f110ef21c49e70d769982d9cf748",
-    "https://ballisticcomainvitation.com/ey47k6na?key=133a98fa319f0178423c2b736d4a78f0",
-    "https://ballisticcomainvitation.com/jfuvns4p?key=6f00c039a36178b9d33a787b41e44d28",
-    "https://ballisticcomainvitation.com/xnx1hpvg8?key=ef700a124d772d930a94469a612c245d",
-    "https://ballisticcomainvitation.com/we4a7gj5b?key=81f559eb5942973ea51955eb13ee6958",
-    "https://ballisticcomainvitation.com/mugv5mbkpj?key=a56dbbe293352e8d30de0c403ba8d49c",
-    "https://ballisticcomainvitation.com/m68fiy4qu?key=561c6fff25af69fa38cd659114f0d3c9",
-    "https://ballisticcomainvitation.com/d0xir5eb?key=3b1e22623dc281467f661119c9a14662",
-    "https://ballisticcomainvitation.com/d6dmniphur?key=ec8c4315e19ccbc125d79e58c8b0fe74",
-    "https://ballisticcomainvitation.com/yhfutmtj?key=19cea88e9d9885e92549186d55f19ac2",
-    "https://ballisticcomainvitation.com/am3g66ajd?key=93e00830385400b8f4ac111f391938c3",
-    "https://ballisticcomainvitation.com/ph9qbmzgh?key=e8ef35790086b45c8be31d85e3d1e6e6",
-    "https://ballisticcomainvitation.com/y2p5abfg?key=9b6272f4e2d1a8cb241436d8e9dd1a0d",
-    "https://ballisticcomainvitation.com/eefh0ty6?key=cb1753551688cac902d231c37f20fbf6",
-    "https://ballisticcomainvitation.com/qgykfke1cq?key=b2e4b3168da0be23567480da0b845511",
-    "https://ballisticcomainvitation.com/y3gjtmby5g?key=391a03344a136f0b2d8f9c6dc0b0d599",
-    "https://ballisticcomainvitation.com/tmnj9x3ygf?key=e530c9fd054bdf4456765f56dbd4cc94",
-    "https://ballisticcomainvitation.com/yaitd1cjq?key=504743d7644f3cea059e350ac7036179",
-    "https://ballisticcomainvitation.com/d975p1ia1?key=59b1d1e2222125366bc7fbe44b134f15",
-    "https://ballisticcomainvitation.com/mt6da2r4?key=c7683521718051f1e2dc41940bcb2536",
-    "https://ballisticcomainvitation.com/crwh571u?key=45ecaac4283185a05a3a08f4399db632",
-    "https://ballisticcomainvitation.com/uuk79wxxqj?key=8bfd5c77926e1a44b9e63913ba8e2075",
-    "https://ballisticcomainvitation.com/y4td2r6q?key=12adf691d75d075d7e1b0c7b76ad3d44",
-    "https://ballisticcomainvitation.com/ia8m9yepd?key=e65e7a4610a977bd11aeab4a95acfe5f",
-    "https://ballisticcomainvitation.com/bg7rb7nc?key=de8387f3762a3b1392272eb6c2d14953",
-    "https://ballisticcomainvitation.com/ynvh9v1yu?key=c343fa247f4526bd27dee10017e03feb",
-    "https://ballisticcomainvitation.com/q9uq78rb?key=4a87d83fccfa4b22b25498eaace64ff2",
-    "https://ballisticcomainvitation.com/fxe4yi2e?key=4e439e16b2684e4be2f61d280e13a46a"
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8",
+    "https://youtu.be/err-fkjrwUI?si=Ocr5nSPlBZ6mUqx8"
   ];
 
-  // ========== NEW FRIENDLY & COMPLIANT OFFER NAMES (30 unique, ad-friendly, user-friendly) ==========
+  // ========== USER-FRIENDLY & AD-COMPLIANT OFFER NAMES ==========
   const OFFER_NAMES = [
-    "✨ Daily Reward Pass", "🎁 Surprise Bonus Pack", "💎 Exclusive Gem Vault", "⚡ Instant Access Token", "🌟 Star Collector Kit",
-    "🏆 Achievement Unlock", "🚀 Fast Lane Voucher", "🎯 Precision Bonus", "🔑 Secret Vault Key", "📀 Digital Loot Crate",
-    "🕹️ Gamer Perk Bundle", "🎧 Audio Rewards Pack", "📱 Mobile Boost Pass", "💡 Bright Deal Token", "🛡️ Secure Plus Vault",
-    "📚 Insider Access", "🎨 Creator Bonus Kit", "⚙️ Utility Upgrade", "🔔 Flash Alert Reward", "🌐 Global Perks Pass",
-    "🧩 Mystery Bonus Tile", "🎵 Platinum Sound Pack", "📸 Snapshot Reward", "🕶️ Stealth Perk Pack", "🍀 Lucky Clover Token",
-    "🧭 Navigator Advantage", "🎲 Dice Roll Bonus", "🃏 Wild Card Reward", "🎈 Celebration Pack", "⭐ Ultimate Perk Vault"
+    "🏕️ Campfire Bonus Kit",
+    "🍂 Autumn Bonus Drop",
+    "🏆 Friendly Milestone",
+    "🎵 Peaceful Sound Pack",
+    "🎨 Kind Creator Kit",
+    "⛰️ Mountain View Reward",
+    "📱 Light Mobile Bonus",
+    "🕹️ Casual Gamer Perk",
+    "🔔 Soft Flash Alert",
+    "🎁 Simple Bonus Pack",
+    "🎡 Ferris Wheel Token",
+    "🌻 Sunflower Gift Pack",
+    "🌿 Pure Lucky Clover",
+    "📀 Basic Digital Pack",
+    "🎲 Simple Dice Reward",
+    "🛡️ Cozy Secure Plus",
+    "⚙️ Simple Utility Perk",
+    "📸 Easy Snapshot",
+    "🌊 Calm Wave Voucher",
+    "🔥 Warm Welcome Pack",
+    "🔑 Gentle Vault Key",
+    "🎧 Calm Audio Reward",
+    "🌟 Daily Glow Reward",
+    "🌐 Gentle Web Access",
+    "🌈 Colorful Daily Gift",
+    "🚀 Smooth Boost Voucher",
+    "❄️ Winter Perk Pack",
+    "🧩 Friendly Mystery Tile",
+    "💎 Easy Reward Gem",
+    "🎯 Clear Bonus Target"
   ];
 
-  // Icons for each offer (matching the theme)
+  // Matching icons for each offer
   const OFFER_ICONS = [
-    "star", "gift", "gem", "bolt", "star", "trophy", "rocket", "bullseye", "key", "database",
-    "gamepad", "headphones", "mobile-alt", "lightbulb", "shield-alt", "book", "palette", "cogs", "bell", "globe",
-    "puzzle-piece", "music", "camera", "sunglasses", "leaf", "compass", "dice-d6", "star-of-life", "balloon", "crown"
+    "trophy",
+    "moon",
+    "mobile-alt",
+    "shield-alt",
+    "tree",
+    "coffee",
+    "camera",
+    "bullseye",
+    "cookie",
+    "cloud",
+    "leaf",
+    "dice-d6",
+    "carrot",
+    "cogs",
+    "palette",
+    "book",
+    "gamepad",
+    "balloon",
+    "wine-glass",
+    "crown",
+    "bolt",
+    "cocktail",
+    "umbrella",
+    "hamburger",
+    "headphones",
+    "leaf",
+    "star-of-life",
+    "gift",
+    "pepper-hot",
+    "compass"
   ];
 
-  // Shuffle array utility (Fisher-Yates) to randomize offer order per user (but we'll keep linear mapping for simplicity)
-  // For consistent but varied user experience we shuffle the order of offers globally once per user.
+  // Shuffle array utility (Fisher-Yates) for unique order per user
   function shuffleArray(arr) {
     for (let i = arr.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -517,9 +582,9 @@
     return arr;
   }
 
-  // Get persistent shuffled order for this user (so each user sees a unique sequence)
+  // Get persistent shuffled order for this user
   function getShuffledIndices() {
-    const ORDER_KEY = "offerVaultShuffledOrderV2";
+    const ORDER_KEY = "vaultShuffledOrderV3";
     const saved = localStorage.getItem(ORDER_KEY);
     if (saved) {
       const parsed = JSON.parse(saved);
@@ -539,6 +604,7 @@
     TIER_OFFERS[tier] = [];
     for (let j = 0; j < 3; j++) {
       const globalIdx = shuffledOrder[(tier - 1) * 3 + j];
+      if (globalIdx === undefined) continue;
       TIER_OFFERS[tier].push({
         name: OFFER_NAMES[globalIdx % OFFER_NAMES.length],
         icon: OFFER_ICONS[globalIdx % OFFER_ICONS.length],
@@ -550,9 +616,9 @@
 
   const TOTAL_OFFERS = 30;
   let clickCounts = new Array(TOTAL_OFFERS).fill(0);
-  let claimedStatus = new Array(TOTAL_OFFERS).fill(false);   // one-time claim flag
-  const STORAGE_KEY = "tier30TrackerV2";
-  const CLAIMED_KEY = "tier30ClaimedV2";
+  let claimedStatus = new Array(TOTAL_OFFERS).fill(false);
+  const STORAGE_KEY = "vaultClicksV3";
+  const CLAIMED_KEY = "vaultClaimedV3";
 
   function loadCounts() {
     const saved = localStorage.getItem(STORAGE_KEY);
@@ -570,7 +636,7 @@
       } catch(e) {}
     }
   }
-  function saveCounts() { 
+  function saveCounts() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(clickCounts));
     localStorage.setItem(CLAIMED_KEY, JSON.stringify(claimedStatus));
   }
@@ -585,20 +651,20 @@
     const grid = document.getElementById("offersGrid");
     grid.innerHTML = "";
     const offers = TIER_OFFERS[currentTier];
+    if (!offers) return;
+    const tierNames = ["Starter Pack", "Bronze Tier", "Silver Tier", "Gold Tier", "Platinum Tier", "Emerald Tier", "Ruby Tier", "Sapphire Tier", "Diamond Tier", "Ultimate Vault"];
     const levelTitle = document.getElementById("levelName");
     const levelBadge = document.getElementById("levelBadge");
-    const tierNames = ["Starter Pack", "Bronze Tier", "Silver Tier", "Gold Tier", "Platinum Tier", "Emerald Tier", "Ruby Tier", "Sapphire Tier", "Diamond Tier", "Ultimate Vault"];
-    levelTitle.innerText = `Tier ${currentTier} · ${tierNames[currentTier-1]}`;
-    levelBadge.innerText = "3 Offers";
+    levelTitle.innerText = `Tier ${currentTier} · ${tierNames[currentTier-1] || "Tier " + currentTier}`;
+    levelBadge.innerText = offers.length + " Offers";
 
-    offers.forEach((offer, localIdx) => {
+    offers.forEach((offer) => {
       const globalIdx = offer.originalIndex;
       const count = clickCounts[globalIdx];
       const isClaimed = claimedStatus[globalIdx];
       const hasClick = count > 0;
-      
+
       const btn = document.createElement("a");
-      // If already claimed, disable the link completely
       if (!isClaimed) {
         btn.href = offer.link;
         btn.target = "_blank";
@@ -608,23 +674,21 @@
       }
       btn.className = `offer-btn ${hasClick ? "clicked" : ""} ${isClaimed ? "disabled" : ""}`;
       btn.setAttribute("data-global", globalIdx);
-      
+
       btn.innerHTML = `<div class="btn-left"><i class="fas fa-${offer.icon}"></i><span>${offer.name}</span></div><div class="click-count">${count}</div>`;
-      
+
       if (!isClaimed) {
         btn.addEventListener("click", (e) => {
           e.preventDefault();
           e.stopPropagation();
           if (claimedStatus[globalIdx]) return false;
-          
-          // Mark as claimed and increment counter (one-time use)
+
           claimedStatus[globalIdx] = true;
           clickCounts[globalIdx] += 1;
           saveCounts();
           updateTotalDisplay();
-          renderCurrentTier();    // refresh to show disabled state
-          
-          // Open the link in new tab
+          renderCurrentTier();
+
           window.open(offer.link, "_blank");
           return false;
         });
@@ -632,7 +696,7 @@
         btn.style.cursor = "not-allowed";
         btn.onclick = (e) => { e.preventDefault(); return false; };
       }
-      
+
       grid.appendChild(btn);
     });
   }
